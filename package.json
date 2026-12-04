@@ -16,7 +16,7 @@
     "@astrojs/sitemap": "3.7.7",
     "@biomejs/biome": "2.4.6",
     "@playform/inline": "0.1.4",
-    "astro": "6.4.8",
+    "astro": "7.4.7",
     "cssnano": "10.0.1",
     "next-language-detector": "1.1.1",
     "prettier": "3.10.2",
