@@ -21,6 +21,6 @@
     "next-language-detector": "1.1.1",
     "prettier": "3.10.3",
     "prettier-plugin-astro": "1.1.2",
-    "remark-link-card-plus": "0.9.1"
+    "remark-link-card-plus": "0.10.0"
   }
 }
